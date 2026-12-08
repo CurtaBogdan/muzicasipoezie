@@ -22,20 +22,27 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const data = await response.json();
 
-      if (data.thumbnail_url) {
+if (data.thumbnail_url) {
 
-        img.onload = function () {
-          img.style.display = "block";
+  const preloader = new Image();
 
-          const placeholder = img.nextElementSibling;
+  preloader.onload = function () {
+    img.src = data.thumbnail_url;
+    img.style.display = "block";
 
-          if (placeholder) {
-            placeholder.style.display = "none";
-          }
-        };
+    const placeholder = img.nextElementSibling;
 
-        img.src = data.thumbnail_url;
-      }
+    if (placeholder) {
+      placeholder.style.display = "none";
+    }
+  };
+
+  preloader.onerror = function () {
+    console.warn("Vimeo thumbnail image failed to load");
+  };
+
+  preloader.src = data.thumbnail_url;
+}
 
     } catch (error) {
       console.warn("Vimeo thumbnail could not be loaded", error);
