@@ -3,17 +3,49 @@ layout: default
 title: Home
 ---
 
-# Ideas into impact
+<section class="hero">
+  <div class="container">
 
-A simple, structured website for sharing our work,
-updates and resources.
+    <div class="hero-label">
+      STATIC WEBSITE DEMONSTRATION
+    </div>
 
-## What we do
+    <h1>Ideas into impact</h1>
 
-We bring people, projects and practical ideas together.
+    <p>
+      A simple, structured website for sharing
+      our work, updates and resources.
+    </p>
 
-## Latest update
+    <a class="hero-button"
+       href="{{ '/projects/' | relative_url }}">
+      Explore projects →
+    </a>
 
-Our new website is taking shape.
+  </div>
+</section>
 
-[Explore our projects]({{ '/projects/' | relative_url }})
+<section class="homepage-content">
+  <div class="container">
+
+    <div class="content-grid">
+
+      <article class="content-card">
+        <h2>What we do</h2>
+        <p>
+          We bring people, projects and
+          practical ideas together.
+        </p>
+      </article>
+
+      <article class="content-card">
+        <h2>Latest update</h2>
+        <p>
+          Our new website is taking shape.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+</section>
