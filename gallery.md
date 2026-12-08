@@ -57,6 +57,11 @@ permalink: /gallery/
 
       {% endfor %}
 
+    </div>
+
+  </div>
+</section>
+
 <!-- IMAGE LIGHTBOX -->
 <div class="image-modal" id="image-modal"
      role="dialog"
@@ -84,8 +89,3 @@ permalink: /gallery/
 
   </div>
 </div>
-
-    </div>
-
-  </div>
-</section>
