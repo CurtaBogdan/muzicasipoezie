@@ -213,3 +213,92 @@ main li {
   }
 
 }
+
+/* =====================================
+   HOMEPAGE HERO
+===================================== */
+
+.hero {
+  background: #134e4a;
+  color: #ffffff;
+  padding: 95px 0;
+}
+
+.hero-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #99f6e4;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 64px);
+  margin-bottom: 25px;
+}
+
+.hero p {
+  color: #ccfbf1;
+  font-size: 21px;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.hero-button {
+  display: inline-block;
+  background: #ffffff;
+  color: #134e4a;
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 25px;
+}
+
+.hero-button:hover {
+  background: #f0fdfa;
+}
+
+/* =====================================
+   HOMEPAGE CONTENT CARDS
+===================================== */
+
+.homepage-content {
+  padding: 65px 0;
+  background: #f8fafc;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.content-card {
+  background: #ffffff;
+  padding: 35px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
+
+.content-card h2 {
+  margin-top: 0;
+  border: none;
+  padding-top: 0;
+}
+
+.content-card p {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 65px 0;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
