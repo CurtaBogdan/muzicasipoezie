@@ -21,14 +21,14 @@ content:
     type: file
     path: about.md
     fields:
-      - name: title
-        label: Page title
+      - name: layout
         type: string
-        required: true
-      - name: body
-        label: Page content
-        type: rich-text
-
+        default: default
+        hidden: true
+      - name: permalink
+        type: string
+        default: /about/
+        hidden: true
   - name: projects
     label: Projects
     type: file
