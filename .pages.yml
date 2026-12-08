@@ -8,6 +8,10 @@ content:
     type: file
     path: index.md
     fields:
+      - name: layout
+        type: string
+        default: default
+        hidden: true
       - name: title
         label: Page title
         type: string
@@ -29,11 +33,27 @@ content:
         type: string
         default: /about/
         hidden: true
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: body
+        label: Page content
+        type: rich-text
+
   - name: projects
     label: Projects
     type: file
     path: projects.md
     fields:
+      - name: layout
+        type: string
+        default: default
+        hidden: true
+      - name: permalink
+        type: string
+        default: /projects/
+        hidden: true
       - name: title
         label: Page title
         type: string
@@ -47,6 +67,14 @@ content:
     type: file
     path: news.md
     fields:
+      - name: layout
+        type: string
+        default: default
+        hidden: true
+      - name: permalink
+        type: string
+        default: /news/
+        hidden: true
       - name: title
         label: Page title
         type: string
@@ -60,6 +88,14 @@ content:
     type: file
     path: contact.md
     fields:
+      - name: layout
+        type: string
+        default: default
+        hidden: true
+      - name: permalink
+        type: string
+        default: /contact/
+        hidden: true
       - name: title
         label: Page title
         type: string
