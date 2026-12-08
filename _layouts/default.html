@@ -22,14 +22,17 @@
         Northstar <span>Initiative</span>
       </a>
 
-      <nav class="main-nav">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="{{ '/projects/' | relative_url }}">Projects</a>
-        <a href="{{ '/news/' | relative_url }}">News</a>
-        <a href="{{ '/contact/' | relative_url }}">Contact</a>
-      </nav>
+<nav class="main-nav" aria-label="Main navigation">
 
+  {% for item in site.data.navigation %}
+
+    <a href="{{ item.url | relative_url }}">
+      {{ item.label | escape }}
+    </a>
+
+  {% endfor %}
+
+</nav>
     </div>
   </header>
 
