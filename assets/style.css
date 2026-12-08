@@ -1,0 +1,215 @@
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.site-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #115e59;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-logo span {
+  color: #64748b;
+  font-weight: 400;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.main-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: #334155;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.main-nav a:hover {
+  background: #f1f5f9;
+  color: #115e59;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+main {
+  min-height: 65vh;
+}
+
+main > .container {
+  padding-top: 55px;
+  padding-bottom: 75px;
+}
+
+main h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: #134e4a;
+  margin: 0 0 25px;
+}
+
+main h2 {
+  font-size: 26px;
+  color: #0f172a;
+  margin-top: 45px;
+  margin-bottom: 15px;
+}
+
+main p {
+  font-size: 18px;
+  max-width: 750px;
+  color: #475569;
+}
+
+main a {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+/* =====================================
+   CONTENT SECTIONS
+===================================== */
+
+main h2 {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 25px;
+}
+
+main ul {
+  padding-left: 25px;
+}
+
+main li {
+  margin-bottom: 10px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 45px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.site-footer strong {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.site-footer p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.site-footer a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.site-footer a:hover {
+  color: #ffffff;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 0;
+    gap: 15px;
+  }
+
+  .main-nav {
+    gap: 5px;
+  }
+
+  .main-nav a {
+    padding: 8px 10px;
+  }
+
+  main > .container {
+    padding-top: 35px;
+    padding-bottom: 50px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .site-footer a {
+    margin-left: 0;
+    margin-right: 20px;
+  }
+
+}
