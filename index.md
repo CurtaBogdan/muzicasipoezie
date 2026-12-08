@@ -43,3 +43,46 @@ title: Home
 
   </div>
 </section>
+
+<!-- FEATURED CONTENT -->
+
+<section class="video-gallery">
+  <div class="container">
+
+    <h2>Featured content</h2>
+
+    <p class="gallery-intro">
+      Explore our featured videos and images.
+    </p>
+
+    <div class="video-grid">
+
+      <!-- FEATURED VIDEOS -->
+
+      {% for video in site.videos %}
+
+        {% if video.published and video.display_in contains "homepage" %}
+
+          {% include video-card.html video=video %}
+
+        {% endif %}
+
+      {% endfor %}
+
+
+      <!-- FEATURED IMAGES -->
+
+      {% for item in site.images %}
+
+        {% if item.published and item.display_in contains "homepage" %}
+
+          {% include image-card.html item=item %}
+
+        {% endif %}
+
+      {% endfor %}
+
+    </div>
+
+  </div>
+</section>
