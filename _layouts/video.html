@@ -16,15 +16,45 @@ layout: default
     {{ page.description }}
   </p>
 
-  <div class="video-player">
+    <div class="video-player">
 
-    {% if page.video_url != "" %}
+    {% assign video_url = page.video_url | default: "" %}
+    {% assign video_id = "" %}
+    {% assign embed_url = "" %}
 
-      <a href="{{ page.video_url }}"
-         target="_blank"
-         rel="noopener noreferrer">
-        Watch this video ↗
-      </a>
+    {% if video_url contains "youtube.com/watch" %}
+      {% assign video_id = video_url | split: "v=" | last | split: "&" | first %}
+      {% assign embed_url = "https://www.youtube-nocookie.com/embed/" | append: video_id %}
+
+    {% elsif video_url contains "youtu.be/" %}
+      {% assign video_id = video_url | split: "youtu.be/" | last | split: "?" | first %}
+      {% assign embed_url = "https://www.youtube-nocookie.com/embed/" | append: video_id %}
+
+    {% elsif video_url contains "vimeo.com/" %}
+      {% assign video_id = video_url | split: "vimeo.com/" | last | split: "?" | first %}
+      {% assign embed_url = "https://player.vimeo.com/video/" | append: video_id %}
+    {% endif %}
+
+    {% if embed_url != "" %}
+
+      <iframe
+        src="{{ embed_url }}"
+        title="{{ page.title | escape }}"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+
+    {% elsif video_url != "" %}
+
+      <p>
+        <a href="{{ video_url | escape }}"
+           target="_blank"
+           rel="noopener noreferrer">
+          Watch video on the original platform ↗
+        </a>
+      </p>
 
     {% else %}
 
