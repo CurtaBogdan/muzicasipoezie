@@ -1,0 +1,12 @@
+title: Northstar Initiative
+description: A demonstration of a structured static website.
+
+baseurl: "/northstar-demo"
+url: ""
+
+markdown: kramdown
+
+collections:
+  videos:
+    output: true
+    permalink: /videos/:name/
