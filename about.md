@@ -1,6 +1,9 @@
 ---
+layout: default
 title: About
+permalink: /about/
 ---
+
 # About us
 
 Learn about our purpose and approach.
