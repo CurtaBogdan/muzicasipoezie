@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<div class="container image-page">
+
+  <p class="image-back">
+    <a href="{{ '/gallery/' | relative_url }}">
+      ← Back to gallery
+    </a>
+  </p>
+
+  <h1>{{ page.title | escape }}</h1>
+
+  {% if page.description %}
+    <p class="image-description">
+      {{ page.description | escape }}
+    </p>
+  {% endif %}
+
+  <figure class="image-detail">
+
+    <img
+      src="{{ page.image | relative_url }}"
+      alt="{{ page.title | escape }}">
+
+    {% if page.credits %}
+      <figcaption>
+        {{ page.credits | escape }}
+      </figcaption>
+    {% endif %}
+
+  </figure>
+
+</div>
