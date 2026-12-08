@@ -6,6 +6,6 @@ image: /assets/Bogdan_Curta.jpg
 credits: Demo image
 display_in:
   - image-gallery
-  - resources
+  - homepage
 published: true
 ---
