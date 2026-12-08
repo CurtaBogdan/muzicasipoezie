@@ -12,7 +12,58 @@ content:
         label: Page title
         type: string
         required: true
+      - name: body
+        label: Page content
+        type: rich-text
 
+  - name: about
+    label: About
+    type: file
+    path: about.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: body
+        label: Page content
+        type: rich-text
+
+  - name: projects
+    label: Projects
+    type: file
+    path: projects.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: body
+        label: Page content
+        type: rich-text
+
+  - name: news
+    label: News
+    type: file
+    path: news.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: body
+        label: Page content
+        type: rich-text
+
+  - name: contact
+    label: Contact
+    type: file
+    path: contact.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
       - name: body
         label: Page content
         type: rich-text
