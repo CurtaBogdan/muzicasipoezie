@@ -15,9 +15,11 @@ permalink: /videos/
 
     <div class="video-grid">
 
-      {% assign published_videos = site.videos | where: "published", true %}
+{% assign published_videos = site.videos | where: "published", true %}
 
-      {% for video in published_videos %}
+{% for video in published_videos %}
+
+  {% if video.display_in contains "video-podcasts" %}
 
 <article class="video-card">
 
