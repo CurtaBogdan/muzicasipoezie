@@ -2,7 +2,7 @@
 layout: video
 title: My second video
 description: Testing automatic video card creation.
-video_url: https://vimeo.com/886816401
+video_url: https://vimeo.com/1185838770
 display_in:
   - video-podcasts
   - resources
