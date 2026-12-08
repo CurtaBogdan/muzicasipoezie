@@ -1,0 +1,37 @@
+---
+layout: default
+---
+
+<div class="container video-page">
+
+  <p class="video-back">
+    <a href="{{ '/videos/' | relative_url }}">
+      ← Back to videos
+    </a>
+  </p>
+
+  <h1>{{ page.title }}</h1>
+
+  <p class="video-description">
+    {{ page.description }}
+  </p>
+
+  <div class="video-player">
+
+    {% if page.video_url != "" %}
+
+      <a href="{{ page.video_url }}"
+         target="_blank"
+         rel="noopener noreferrer">
+        Watch this video ↗
+      </a>
+
+    {% else %}
+
+      <p>Video coming soon.</p>
+
+    {% endif %}
+
+  </div>
+
+</div>
