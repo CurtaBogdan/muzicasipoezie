@@ -7,19 +7,18 @@ title: Home
   <div class="container">
 
     <div class="hero-label">
-      STATIC WEBSITE DEMONSTRATION
+      {{ site.data.homepage.hero_label }}
     </div>
 
-    <h1>Ideas into impact</h1>
+    <h1>{{ site.data.homepage.hero_title }}</h1>
 
     <p>
-      A simple, structured website for sharing
-      our work, updates and resources.
+      {{ site.data.homepage.hero_description }}
     </p>
 
     <a class="hero-button"
        href="{{ '/projects/' | relative_url }}">
-      Explore projects →
+      {{ site.data.homepage.button_text }} →
     </a>
 
   </div>
@@ -31,18 +30,13 @@ title: Home
     <div class="content-grid">
 
       <article class="content-card">
-        <h2>What we do</h2>
-        <p>
-          We bring people, projects and
-          practical ideas together.
-        </p>
+        <h2>{{ site.data.homepage.card1_title }}</h2>
+        <p>{{ site.data.homepage.card1_description }}</p>
       </article>
 
       <article class="content-card">
-        <h2>Latest update</h2>
-        <p>
-          Our new website is taking shape.
-        </p>
+        <h2>{{ site.data.homepage.card2_title }}</h2>
+        <p>{{ site.data.homepage.card2_description }}</p>
       </article>
 
     </div>
