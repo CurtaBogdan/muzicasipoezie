@@ -27,44 +27,17 @@ permalink: /resources/
 
 {% endfor %}
 
-      <!-- IMAGES -->
+<!-- IMAGES -->
 
-      {% for item in site.images %}
+{% for item in site.images %}
 
-        {% if item.published and item.display_in contains "resources" %}
+  {% if item.published and item.display_in contains "resources" %}
 
-          <article class="video-card">
+    {% include image-card.html item=item %}
 
-            <a href="{{ item.url | relative_url }}"
-               class="video-card-thumbnail">
+  {% endif %}
 
-              <img
-                src="{{ item.image | relative_url }}"
-                alt="{{ item.title | escape }}"
-                loading="lazy">
-
-            </a>
-
-            <div class="video-card-content">
-
-              <span class="video-card-label">IMAGE</span>
-
-              <h2>{{ item.title | escape }}</h2>
-
-              <p>{{ item.description | escape }}</p>
-
-              <a href="{{ item.url | relative_url }}"
-                 class="video-card-link">
-                View image →
-              </a>
-
-            </div>
-
-          </article>
-
-        {% endif %}
-
-      {% endfor %}
+{% endfor %}
 
     </div>
 
