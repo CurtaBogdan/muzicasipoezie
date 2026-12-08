@@ -228,3 +228,21 @@ content:
         label: Published
         type: boolean
         default: true
+
+  - name: navigation
+    label: Navigation menu
+    type: file
+    path: _data/navigation.yml
+    format: yaml
+    list: true
+
+    fields:
+      - name: label
+        label: Menu label
+        type: string
+        required: true
+
+      - name: url
+        label: Destination URL
+        type: string
+        required: true
