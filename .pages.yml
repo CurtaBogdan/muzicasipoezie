@@ -6,19 +6,41 @@ content:
   - name: homepage
     label: Homepage
     type: file
-    path: index.md
+    path: _data/homepage.yml
+    format: yaml
     fields:
-      - name: layout
+      - name: hero_label
+        label: Hero label
         type: string
-        default: default
-        hidden: true
-      - name: title
-        label: Page title
+
+      - name: hero_title
+        label: Hero title
         type: string
         required: true
-      - name: body
-        label: Page content
-        type: rich-text
+
+      - name: hero_description
+        label: Hero description
+        type: text
+
+      - name: button_text
+        label: Button text
+        type: string
+
+      - name: card1_title
+        label: First card title
+        type: string
+
+      - name: card1_description
+        label: First card description
+        type: text
+
+      - name: card2_title
+        label: Second card title
+        type: string
+
+      - name: card2_description
+        label: Second card description
+        type: text
 
   - name: about
     label: About
