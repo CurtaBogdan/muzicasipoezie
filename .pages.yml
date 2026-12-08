@@ -125,3 +125,54 @@ content:
       - name: body
         label: Page content
         type: rich-text
+
+  - name: videos
+    label: Videos
+    type: collection
+    path: _videos
+    filename: "{primary}.md"
+
+    view:
+      primary: title
+      fields: [title, published, series]
+
+    fields:
+      - name: layout
+        type: string
+        default: video
+        hidden: true
+
+      - name: title
+        label: Video title
+        type: string
+        required: true
+
+      - name: description
+        label: Description
+        type: text
+
+      - name: video_url
+        label: YouTube or Vimeo URL
+        type: string
+
+      - name: series
+        label: Series
+        type: string
+
+      - name: display_in
+        label: Display in
+        type: select
+        options:
+          multiple: true
+          values:
+            - name: video-podcasts
+              label: Video podcasts
+            - name: resources
+              label: Resources
+            - name: homepage
+              label: Homepage
+
+      - name: published
+        label: Published
+        type: boolean
+        default: true
