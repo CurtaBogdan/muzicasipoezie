@@ -15,46 +15,17 @@ permalink: /resources/
 
     <div class="video-grid">
 
-      <!-- VIDEOS -->
+<!-- VIDEOS -->
 
-      {% for video in site.videos %}
+{% for video in site.videos %}
 
-        {% if video.published and video.display_in contains "resources" %}
+  {% if video.published and video.display_in contains "resources" %}
 
-          <article class="video-card">
+    {% include video-card.html video=video %}
 
-            <a href="{{ video.url | relative_url }}"
-               class="video-card-thumbnail">
+  {% endif %}
 
-              <div class="video-thumbnail-placeholder">
-                <span>VIDEO</span>
-              </div>
-
-              <span class="video-play-icon">▶</span>
-
-            </a>
-
-            <div class="video-card-content">
-
-              <span class="video-card-label">VIDEO</span>
-
-              <h2>{{ video.title | escape }}</h2>
-
-              <p>{{ video.description | escape }}</p>
-
-              <a href="{{ video.url | relative_url }}"
-                 class="video-card-link">
-                View video →
-              </a>
-
-            </div>
-
-          </article>
-
-        {% endif %}
-
-      {% endfor %}
-
+{% endfor %}
 
       <!-- IMAGES -->
 
