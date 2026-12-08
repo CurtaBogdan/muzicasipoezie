@@ -352,3 +352,82 @@ main > p:last-child {
   font-size: 18px;
   font-weight: 700;
 }
+
+/* =====================================
+   VIDEO GALLERY
+===================================== */
+
+.video-gallery {
+  padding: 65px 0;
+  background: #f8fafc;
+}
+
+.gallery-intro {
+  font-size: 20px;
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.video-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.video-card-content {
+  padding: 30px;
+}
+
+.video-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #0f766e;
+}
+
+.video-card h2 {
+  font-size: 22px;
+  margin: 15px 0;
+  padding: 0;
+  border: none;
+}
+
+.video-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.video-card-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
