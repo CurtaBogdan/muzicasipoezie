@@ -1,0 +1,18 @@
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: homepage
+    label: Homepage
+    type: file
+    path: index.md
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+
+      - name: body
+        label: Page content
+        type: rich-text
