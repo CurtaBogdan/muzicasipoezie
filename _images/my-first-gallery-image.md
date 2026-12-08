@@ -7,5 +7,6 @@ credits: Demo image
 display_in:
   - image-gallery
   - homepage
+  - resources
 published: true
 ---
