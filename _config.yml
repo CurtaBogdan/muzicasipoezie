@@ -10,3 +10,7 @@ collections:
   videos:
     output: true
     permalink: /videos/:name/
+
+  images:
+    output: true
+    permalink: /gallery/:name/
