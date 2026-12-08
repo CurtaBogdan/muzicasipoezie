@@ -600,3 +600,76 @@ main > p:last-child {
   color: #64748b;
   font-size: 14px;
 }
+
+/* IMAGE LIGHTBOX */
+
+.image-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(15, 23, 42, 0.95);
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.image-modal.is-open {
+  display: flex;
+}
+
+.image-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.image-modal figure {
+  margin: 0;
+  text-align: center;
+}
+
+.image-modal img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.image-modal figcaption {
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+.image-modal figcaption h2 {
+  color: #ffffff;
+  border: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.image-modal figcaption p {
+  color: #cbd5e1;
+  margin: 5px auto;
+}
+
+.image-modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+  background: #ffffff;
+  color: #0f172a;
+  border: 0;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 28px;
+  cursor: pointer;
+}
