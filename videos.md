@@ -43,12 +43,19 @@ permalink: /videos/
         alt="{{ video.title | escape }}"
         loading="lazy">
 
-    {% elsif video_url contains "vimeo.com/" %}
+{% elsif video_url contains "vimeo.com/" %}
 
-      <div class="video-thumbnail-placeholder">
-        <span>VIMEO VIDEO</span>
-      </div>
+  <img
+    class="vimeo-thumbnail"
+    data-vimeo-url="{{ video_url | escape }}"
+    alt="{{ video.title | escape }}"
+    loading="lazy"
+    style="display:none;">
 
+  <div class="video-thumbnail-placeholder">
+    <span>VIMEO VIDEO</span>
+  </div>
+  
     {% else %}
 
       <div class="video-thumbnail-placeholder">
