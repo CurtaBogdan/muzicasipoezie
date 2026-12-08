@@ -32,9 +32,11 @@ permalink: /videos/
     {% assign video_id = video_url | split: "embed/" | last | split: "?" | first %}
   {% endif %}
 
-  <a href="{{ video.url | relative_url }}"
-     class="video-card-thumbnail"
-     aria-label="View {{ video.title | escape }}">
+<a href="{{ video.url | relative_url }}"
+   class="video-card-thumbnail"
+   data-video-url="{{ video.video_url | escape }}"
+   data-video-title="{{ video.title | escape }}"
+   aria-label="Play {{ video.title | escape }}">
 
     {% if video_id != "" %}
 
