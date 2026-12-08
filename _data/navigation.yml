@@ -1,23 +1,16 @@
 - label: Home
   url: /
-
 - label: About
   url: /about/
-
 - label: Projects
   url: /projects/
-
 - label: Resources
   url: /resources/
-
 - label: Videos
   url: /videos/
-
-- label: Image gallery
+- label: Gallery
   url: /gallery/
-
 - label: News
   url: /news/
-
 - label: Contact
   url: /contact/
