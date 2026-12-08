@@ -31,24 +31,3 @@ permalink: /videos/
 
   </div>
 </section>
-
-<!-- VIDEO POPUP -->
-<div class="video-modal" id="video-modal"
-     role="dialog"
-     aria-modal="true"
-     aria-label="Video player"
-     aria-hidden="true">
-
-  <div class="video-modal-content">
-
-    <button class="video-modal-close"
-            type="button"
-            aria-label="Close video">
-      &times;
-    </button>
-
-    <div class="video-modal-player" id="video-modal-player">
-    </div>
-
-  </div>
-</div>
