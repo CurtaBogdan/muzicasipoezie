@@ -49,7 +49,7 @@ permalink: /videos/
     class="vimeo-thumbnail"
     data-vimeo-url="{{ video_url | escape }}"
     alt="{{ video.title | escape }}"
-    loading="lazy"
+    loading="eager"
     style="display:none;">
 
   <div class="video-thumbnail-placeholder">
