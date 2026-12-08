@@ -91,7 +91,9 @@ permalink: /videos/
 
         </article>
 
-      {% endfor %}
+  {% endif %}
+
+{% endfor %}
 
     </div>
 
